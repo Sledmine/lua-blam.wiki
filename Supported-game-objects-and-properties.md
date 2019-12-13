@@ -67,11 +67,3 @@
 | ------------- | ---------------------------------------------------- | ------------- | ------------- |
 | count         | Quantity of strings on the tag                       | Nothing       | Number        |
 | stringList    | Array containing the text of every string on the tag | Array[string] | Array[string] |
-
-
-## Implementing LuaBlam
-You can implement luablam in your script by just adding this line:
-```lua
-local blam = require("luablam")
-```
-
