@@ -1,7 +1,6 @@
 Welcome to the LuaBlam wiki!
 
 ## Installing LuaBlam
-
 You can install LuaBlam into Halo Custom Edition using [Mercury - Package Manager](https://github.com/Sledmine/Mercury).<br>
 ```
 mercury install luablam
