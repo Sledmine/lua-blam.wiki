@@ -61,9 +61,25 @@
 ## Supported tags objects and properties:
 
 ### Unicode String List Tag
-> Can contain text about the name of **weapons, vehicles, ui widgets, huds, etc**.
+> Can contain text about the name of **weapons, vehicles, ui strings, huds, etc**.
 
 | Property Name | Description                                          | Takes         | Returns       |
 | ------------- | ---------------------------------------------------- | ------------- | ------------- |
 | count         | Quantity of strings on the tag                       | Nothing       | Number        |
-| stringList    | Array containing the text of every string on the tag | Array[string] | Array[string] |
+| stringList    | Array containing the text of every string on the tag | Array[String] | Array[String] |
+
+### UI Widget Definition Tag
+> Interfaces and menus data **pause menu, main menu, etc**.
+
+| Property Name     | Description                                                                          | Takes       | Returns     |
+| ----------------- | ------------------------------------------------------------------------------------ | ----------- | ----------- |
+| type              | Type of widget of the tag                                                            | Number      | Number      |
+| controllerIndex   | Index of the widget controller                                                       | Number      | Number      |
+| name              | Name of the widget in the tag                                                        | String      | String      |
+| boundsX           | Amount of the bounds in X of the bitmap in the widget                                | Number      | Number      |
+| boundsY           | Amount of the bounds in Y of the bitmap in the widget                                | Number      | Number      |
+| height            | Height size of the widget                                                            | Number      | Number      |
+| width             | Width size of the widget                                                             | Number      | Number      |
+| eventType         | Type of the event on the first event handler (TODO: support multiple event handlers) | Number      | Number      |
+| childWidgetsCount | Quantity of childs of this widget                                                    | Number      | Number      |
+| childWidgetsList  | Array with all the child widgets of the current widget                               | Array[Self] | Array[Self] |
