@@ -83,3 +83,4 @@
 | eventType         | Type of the event on the first event handler (TODO: support multiple event handlers) | Number      | Number      |
 | childWidgetsCount | Quantity of childs of this widget                                                    | Number      | Number      |
 | childWidgetsList  | Array with all the child widgets of the current widget                               | Array[Self] | Array[Self] |
+
