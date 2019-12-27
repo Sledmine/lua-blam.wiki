@@ -66,7 +66,7 @@
 | Property Name | Description                                          | Takes         | Returns       |
 | ------------- | ---------------------------------------------------- | ------------- | ------------- |
 | count         | Quantity of strings on the tag                       | Nothing       | Number        |
-| stringList    | Array containing the text of every string on the tag | Array[String] | Array[String] |
+| stringList    | Array containing the text of every string on the tag | Array[string] | Array[string] |
 
 ### UI Widget Definition Tag
 > Interfaces and menus data **pause menu, main menu, etc**.
@@ -82,5 +82,5 @@
 | width             | Width size of the widget                                                             | Number      | Number      |
 | eventType         | Type of the event on the first event handler (TODO: support multiple event handlers) | Number      | Number      |
 | childWidgetsCount | Quantity of childs of this widget                                                    | Number      | Number      |
-| childWidgetsList  | Array with all the child widgets of the current widget                               | Array[Self] | Array[Self] |
+| childWidgetsList  | Array with all the child widgets of the current widget                               | Array[tagId] | Array[tagId] |
 
