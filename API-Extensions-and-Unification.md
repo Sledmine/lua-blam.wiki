@@ -12,7 +12,7 @@ blam.uiWidgetDefinition(tagAddress)
 ```lua
 get_tag_path(31868138)
 
-get_tag_id("vehicles\\ghost\\ghost_mp")
+get_tag_id('vehi', 'vehicles\\ghost\\ghost_mp')
 ```
 
 ## Expanded API functions
@@ -30,7 +30,7 @@ function get_tag_id(type, path)
 end
 
 -- Usage example:
-local ghostTagId = get_tag_id("vehi", "vehicles\\ghost\\ghost_mp")
+local ghostTagId = get_tag_id('vehi', 'vehicles\\ghost\\ghost_mp')
 
 -- Please use blam tag types like "weap", "bipd", "vehi", etc.
 -- Chimera provides support for full tag type name but SAPP doesn't.
