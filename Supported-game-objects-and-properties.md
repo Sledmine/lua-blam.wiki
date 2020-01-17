@@ -1,9 +1,11 @@
 ### Object Generic
+
 > Basically every kind of thing that can be spawned in a map is a **game object**.<br>
+
 **These properties are shared between different types of game objects.**
 
 | Property Name            | Description                                                                                                                                                                                                                                        | Takes         | Returns |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | ------- |
+|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|---------|
 | tagId                    | Index ID of the tag that the object is loading.                                                                                                                                                                                                    | DWORD         | Number  |
 | collision                | Enable/disable collision geometry of the object                                                                                                                                                                                                    | Boolean / 1-0 | Boolean |
 | collideable              | If other objects can pass through the object (the collision still present for bullets and stuff)                                                                                                                                                   | Boolean / 1-0 | Boolean |
@@ -33,10 +35,11 @@
 | regionPermutation[Index] | Permutation index of the first model region of the object, from 1 to 8.                                                                                                                                                                            | WORD          | Number  |
 
 ### Biped
+
 > Bipeds are usually **players**, **enemies**, and RARELY some kind of **vehicles**.
 
 | Property Name  | Description                                                          | Takes         | Returns |
-| -------------- | -------------------------------------------------------------------- | ------------- | ------- |
+|----------------|----------------------------------------------------------------------|---------------|---------|
 | invisible      | Current invisible state of the biped                                 | Boolean / 1-0 | Boolean |
 | noDropItems    | Biped is able to drop his items at dying                             | Boolean / 1-0 | Boolean |
 | flashlight     | Current state of biped flashlight                                    | Boolean / 1-0 | Boolean |
@@ -61,26 +64,38 @@
 ## Supported tags objects and properties:
 
 ### Unicode String List Tag
+
 > Can contain text about the name of **weapons, vehicles, ui strings, huds, etc**.
 
 | Property Name | Description                                          | Takes         | Returns       |
-| ------------- | ---------------------------------------------------- | ------------- | ------------- |
+|---------------|------------------------------------------------------|---------------|---------------|
 | count         | Quantity of strings on the tag                       | Nothing       | Number        |
 | stringList    | Array containing the text of every string on the tag | Array[string] | Array[string] |
 
 ### UI Widget Definition Tag
+
 > Interfaces and menus data **pause menu, main menu, etc**.
 
-| Property Name     | Description                                                                          | Takes       | Returns     |
-| ----------------- | ------------------------------------------------------------------------------------ | ----------- | ----------- |
-| type              | Type of widget of the tag                                                            | Number      | Number      |
-| controllerIndex   | Index of the widget controller                                                       | Number      | Number      |
-| name              | Name of the widget in the tag                                                        | String      | String      |
-| boundsX           | Amount of the bounds in X of the bitmap in the widget                                | Number      | Number      |
-| boundsY           | Amount of the bounds in Y of the bitmap in the widget                                | Number      | Number      |
-| height            | Height size of the widget                                                            | Number      | Number      |
-| width             | Width size of the widget                                                             | Number      | Number      |
-| eventType         | Type of the event on the first event handler (TODO: support multiple event handlers) | Number      | Number      |
-| childWidgetsCount | Quantity of childs of this widget                                                    | Number      | Number      |
+| Property Name     | Description                                                                          | Takes        | Returns      |
+|-------------------|--------------------------------------------------------------------------------------|--------------|--------------|
+| type              | Type of widget of the tag                                                            | Number       | Number       |
+| controllerIndex   | Index of the widget controller                                                       | Number       | Number       |
+| name              | Name of the widget in the tag                                                        | String       | String       |
+| boundsX           | Amount of the bounds in X of the bitmap in the widget                                | Number       | Number       |
+| boundsY           | Amount of the bounds in Y of the bitmap in the widget                                | Number       | Number       |
+| height            | Height size of the widget                                                            | Number       | Number       |
+| width             | Width size of the widget                                                             | Number       | Number       |
+| eventType         | Type of the event on the first event handler (TODO: support multiple event handlers) | Number       | Number       |
+| childWidgetsCount | Quantity of childs of this widget                                                    | Number       | Number       |
 | childWidgetsList  | Array with all the child widgets of the current widget                               | Array[tagId] | Array[tagId] |
 
+ ### Scenario
+
+> File containing all the data of the map like **player spawning**, **sceneries position**, **netgame setup**, etc.
+
+| Property Name       | Description                                             | Takes        | Returns      |
+|---------------------|---------------------------------------------------------|--------------|--------------|
+| sceneryPaletteCount | Quantity of sceneries in the scenario palette           | Nothing      | Number       |
+| sceneryPaletteList  | Scenery list in the scenario palette                    | Nothing      | Array[tagId] |
+| spawnLocationCount  | Quantity of spawn points in the scenario                | Nothing      | Number       |
+| spawnLocationList   | Spawn points list in the scenario                       | Array[tagId] | Array[tagId] |
