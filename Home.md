@@ -5,7 +5,7 @@ You can install LuaBlam into Halo Custom Edition using [Mercury - Package Manage
 ```
 mercury install luablam
 ```
-**WARNING!!!**: LuaBlam package from **Mercury** repository is minified, if you want to look at source code comments and readable sentences you need to use the files from this branch or install luiablam dev version using:
+**WARNING!!!**: LuaBlam package from **Mercury** repository is minified, if you want to look at source code comments and readable sentences you need to use the files from this branch or install luiblam developer version:
 ```
 mercury install luablam-dev
 ```
