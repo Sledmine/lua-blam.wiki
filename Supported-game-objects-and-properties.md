@@ -58,7 +58,7 @@
 | primaryNades   | Count of current primary nades of the biped                          | Byte          | Number  |
 | secondaryNades | Count of current secondary nades nades of the biped                  | Byte          | Number  |
 
-## Supported tags objects and properties:
+## Supported tag objects and properties:
 
 ### Unicode String List Tag
 > Can contain text about the name of **weapons, vehicles, ui strings, huds, etc**.
